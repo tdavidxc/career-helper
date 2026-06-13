@@ -1,2 +1,66 @@
 # career-helper
+
 Designing a system that uses LangGraph to help with modifying a job application based on the role profile.
+
+
+
+
+
+
+
+Designing Notes:
+
+
+Building of with an initial prototype which can:
+
+1. Take Job description input
+2. Take a user profile input
+3. Prompt optimisation from both the inputs to limit token useage
+4. Generate a Cover Letter
+
+Further improvements can include things like:
+
+* CV tailoring
+* STAR question generation
+* Role-fit explanations
+* Interview Preparation workflow
+* A feedback loop
+* Application Tracking for each job
+
+
+
+Project Structure:
+
+* .env
+* .gitignore
+* README.md #this file
+* pyproject.toml
+* LICENSE
+* app/
+  * _ _ init _ _.py
+  * main.py #CLI entry point to run the graph
+  * config.py #API keys, model selection, parameters etc.
+  * graph.py #The core LangGraph State, Nodes, Edge routing
+  * prompts.py #Prompt templates (possibly as strings)
+  * schemas.py #Pydantic models for State, UserProfile and JobDescription
+  * llm.py #Initialisation of the LLM model/s
+* data/
+  * my_cv.json #my cv
+  * job_description.txt #raw txt format of the target job description
+* tests/
+  * ...
+* docs/
+  * ...
+
+
+
+
+
+
+
+
+## Credits/Acknowledgements:
+
+### This project uses code and ideas adapted from the following sources
+
+Pydantic: https://pydantic.dev/docs/validation/latest/concepts/models/
