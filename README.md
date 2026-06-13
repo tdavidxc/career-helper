@@ -2,14 +2,7 @@
 
 Designing a system that uses LangGraph to help with modifying a job application based on the role profile.
 
-
-
-
-
-
-
 Designing Notes:
-
 
 Building of with an initial prototype which can:
 
@@ -26,8 +19,6 @@ Further improvements can include things like:
 * Interview Preparation workflow
 * A feedback loop
 * Application Tracking for each job
-
-
 
 Project Structure:
 
@@ -54,8 +45,7 @@ Project Structure:
 
 
 
-
-
+Utilising ollama qwen3:8b as a local LLM for the project, but with LangGraph's modular structure, the LLMs can be switched out later for any online with APIs as required.
 
 
 
