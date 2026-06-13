@@ -1,0 +1,37 @@
+Graduate Software Engineer
+
+Location: Manchester, UK
+
+About the Role
+
+We are seeking a Graduate Software Engineer to join our growing engineering team. You will work alongside experienced developers to design, build and maintain scalable software solutions.
+
+Responsibilities
+
+- Develop and maintain backend services and APIs.
+- Collaborate with product managers and designers.
+- Write clean, maintainable and well-tested code.
+- Participate in code reviews and Agile ceremonies.
+- Troubleshoot and debug software issues.
+
+Requirements
+
+- Degree in Computer Science or related discipline.
+- Experience with Python, Java or C#.
+- Understanding of REST APIs.
+- Familiarity with Git version control.
+- Knowledge of SQL databases.
+- Strong communication skills.
+
+Desirable Skills
+
+- Docker or Kubernetes experience.
+- AWS or cloud platform knowledge.
+- Exposure to machine learning or AI technologies.
+
+Company Values
+
+- Continuous learning.
+- Collaboration.
+- Customer focus.
+- Innovation.

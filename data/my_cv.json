@@ -1,0 +1,112 @@
+{
+    "name": "Tom David",
+    "email": "tom241238@gmail.com",
+    "location": "93 St Johns Road, Slough, Berkshire, UK",
+    "phone": "+44 7795550224",
+    "linkedin": "www.linkedin.com/in/tdavidxc",
+
+    "summary": "Computer Science with Artificial Intelligence student at the University of Nottingham with experience in software development and team-based engineering projects. Skilled in Python and Java, with a strong foundation in building, testing and maintaining applications. Seeking a graduate role to further develop technical skills.",
+
+    "education": [
+        {
+            "institution": "University of Nottingham",
+            "degree": "Bsc in Computer Science with Artificial Intelligence",
+            "start_date": "09/2023",
+            "end_date": "07/2026",
+            "grade": "Expected 2:1",
+            "description": "Completed multiple team-based software engineering and AI projects, serving as team administrator, team lead and administrator throughout these projects to coordinate workflow and delivery."
+        },
+        {
+            "institution": "St Bernard's Catholic Grammar School",
+            "degree": "A Levels",
+            "start_date": "09/2021",
+            "end_date": "07/2023",
+            "grade": "A in Computer Science, A in Mathematics, B in Physics",
+            "description": "Earned the only distinction in the Computer Science Bebras challenge in my cohort Coursework in Computer Science creating a Stock trading simulator in python"
+        },
+        {
+            "institution": "St Bernard's Catholic Grammar School",
+            "degree": "GCSEs",
+            "start_date": "09/2016",
+            "end_date": "07/2021",
+            "grade": "12 GCSEs from 9-6, including 8 in Mathematics and 7 in Computer Science",
+            "description": ""
+        }
+    ],
+
+    "experience": [
+        {
+            "company": "University of Nottingham",
+            "position": "Software Engineering",
+            "location": "Nottingham, UK",
+            "start_date": "09/2024",
+            "end_date": "07/2025",
+            "description": "Collaborated in a 6-person agile team over 10 months to develop a ventilator UI using CSS, Java, JavaFX and FXML, delivering features through sprint-based development aligning with stakeholder requirements. Built a modular application following MVC architecture and OOP principles, improving code maintainability in a high-stakes environment achieving over 70% as a final performance score Worked with Jira and Figma to manage tasks/workflows, design UI prototypes and track requirements throughout the development lifecycle with NASA FRET for formal verification. Implemented Unit testing to validate core functionality and support system reliability, contributing to a final demo and stakeholder presentation "
+        },
+        {
+            "company": "Independent",
+            "position": "Tutor",
+            "location": "Slough, UK",
+            "start_date": "09/2023",
+            "end_date": "05/2025",
+            "description": "Improved students grades by 1-2 levels on average • Adapted teaching style and prepared lesson plans for 5+ students simultaneously • Designed structured lesson plans tailored to everyones weaknesses"
+        }
+    ],
+
+    "academic_projects": [
+        {
+            "title": "Autonomous Agents",
+            "skills_learned": "Python, OOP, R-Learning, Physics Simulation, Git",
+            "description": "Designed a Python-based AI simulation modelling autonomous missile interception using predictive targeting, Reinforcement learning for 18 states and corporative agent behaviours in a 2D environment. Designed a modular architecture separating simulation loops, environment states, agent logic, testing logic and configurations Implemented core physics-based systems, performance metric collection and with trained Q tables, and parameter tuning, improving missile interceptions by 3 seconds on average."
+        },
+        {
+            "title": "Hyper-herustic design to solve Sight-Seeing Problems",
+            "skills_learned": "Python, HyFlex, Java, Scikit-learn, TensorFlow, Jupyter Notebooks",
+            "description": "Designed and implemented multiple learning-based hyper-heuristics to optimise sight-seeing problem solutions, improving solution efficiency through methods such as parameter tuning Modelled a problem representation, parsers/readers, following OOP style development"
+        }
+    ],
+
+    "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "R",
+        "SQL",
+        "HTML",
+        "CSS",
+        "JSON",
+        "TensorFlow",
+        "Scikit-learn",
+        "Junit",
+        "JavaFX",
+        "sqlite3",
+        "Node.js",
+        "React.js",
+        "Next.js",
+        "AI/ML",
+        "Numpy",
+        "Pandas",
+        "Git",
+        "Juypter Notebooks",
+        "Visual Paradigm",
+        "Office",
+        "Jira",
+        "Visual Studio Code",
+        "Kanban",
+        "Bash",
+        "Linux Venv (Kali)",
+        "FRET",
+        "OOP",
+        "MVC",
+        "TDD",
+        "Agile/V/Scrum",
+        "Version Control",
+        "Teamwork",
+        "Problem Solving",
+        "Interpersonal Communication",
+        "Leadership",
+        "Presentation",
+        "Time Management",
+        "Mentorship"
+    ]
+}
