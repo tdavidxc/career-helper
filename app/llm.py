@@ -6,5 +6,6 @@ llm = ChatOllama(
     model=settings.model_name,
     base_url=settings.ollama_base_url,
     temperature=settings.temperature,
-    max_tokens=settings.max_tokens,
+    num_predict=settings.max_tokens, #unlike LLMs like OpenAI, Ollama uses num_predict instead of max tokens
+    reasoning=False, #disabling the <think> tags by default
 )

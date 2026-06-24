@@ -1,0 +1,45 @@
+**CANDIDATE INFO**  
+Name: Tom David  
+Email: tom241238@gmail.com  
+Phone: +44 7795550224  
+Location: 93 St Johns Road, Slough, Berkshire, UK  
+LinkedIn: www.linkedin.com/in/tdavidxc  
+
+**SUMMARY**  
+A Computer Science with Artificial Intelligence student at the University of Nottingham, with hands-on experience in software development and team-based engineering projects. Proficient in Python and Java, with a solid understanding of REST APIs, SQL databases, and Git version control. Familiar with machine learning concepts and eager to contribute to scalable backend solutions through collaborative and agile practices.  
+
+**EXPERIENCE**  
+Software Engineering at University of Nottingham (09/2024 - 07/2025)  
+- Collaborated in an agile team to develop a ventilator UI, delivering features through sprint-based development aligned with stakeholder requirements.  
+- Implemented a modular application using MVC architecture and OOP principles, enhancing code maintainability in a high-stakes environment.  
+- Utilized Jira and Figma to manage tasks, design UI prototypes, and track requirements throughout the development lifecycle.  
+
+Tutor at Independent (09/2023 - 05/2025)  
+- Designed structured lesson plans tailored to students' weaknesses, improving average grades by 1-2 levels.  
+- Adapted teaching styles to meet the needs of 5+ students simultaneously.  
+- Provided clear explanations and feedback to support student progress and understanding.  
+
+**EDUCATION**  
+Bsc in Computer Science with Artificial Intelligence — University of Nottingham (09/2023 - 07/2026)  
+Expected 2:1  
+Completed multiple team-based software engineering and AI projects, serving as team administrator, team lead and administrator throughout these projects to coordinate workflow and delivery.  
+
+A Levels — St Bernard's Catholic Grammar School (09/2021 - 07/2023)  
+A in Computer Science, A in Mathematics, B in Physics  
+Earned the only distinction in the Computer Science Bebras challenge in my cohort  
+Coursework in Computer Science creating a Stock trading simulator in python  
+
+GCSEs — St Bernard's Catholic Grammar School (09/2016 - 07/2021)  
+12 GCSEs from 9-6, including 8 in Mathematics and 7 in Computer Science  
+
+**ACADEMIC PROJECTS**  
+Autonomous Agents  
+- Developed a Python-based AI simulation for autonomous missile interception, implementing reinforcement learning for predictive targeting and collaborative agent behaviors in a 2D environment.  
+- Designed a modular architecture with Git version control, enabling scalable simulation loops, environment states, and performance metric collection for improved system reliability.  
+
+Hyper-heuristic design to solve Sight-Seeing Problems  
+- Implemented hyper-heuristics using Python and HyFlex to optimize sight-seeing problem solutions, enhancing efficiency through parameter tuning and machine learning techniques.  
+- Created a structured problem representation with OOP principles, parsers, and readers, supporting scalable and maintainable solution development.  
+
+**SKILLS**  
+Python, Java, JavaScript, R, SQL, HTML, CSS, JSON, TensorFlow, Scikit-learn, Junit, JavaFX, sqlite3, Node.js, React.js, Next.js, AI/ML, Numpy, Pandas, Git, Juypter Notebooks, Visual Paradigm, Office, Jira, Visual Studio Code, Kanban, Bash, Linux Venv (Kali), FRET, OOP, MVC, TDD, Agile/V/Scrum, Version Control, Teamwork, Problem Solving, Interpersonal Communication, Leadership, Presentation, Time Management, Mentorship

@@ -2,7 +2,21 @@
 
 Designing a system that uses LangGraph to help with modifying a job application based on the role profile.
 
-Designing Notes:
+
+**Dependencies:**
+
+$ pip install langgraph langchain-ollama langchain-core pydantic pydantic-settings
+
+**To run:**
+
+$ python -m main --cv data/my_cv.json --jd data/job_description.txt --output output/tailored_cv.txt
+
+Then Modify job_description.txt to your required role description and my_cv.json to your personal CV.
+
+The resulting tailored CV will appear in /app/output/tailored_cv.txt
+
+
+**Designing Notes:**
 
 Building of with an initial prototype which can:
 
@@ -43,13 +57,13 @@ Project Structure:
 * docs/
   * ...
 
-
-
 Utilising ollama qwen3:8b as a local LLM for the project, but with LangGraph's modular structure, the LLMs can be switched out later for any online with APIs as required.
 
-
-
 ## Credits/Acknowledgements:
+
+This project is entirely made with the help of OpenAI's ChatGPT and Anthropic's Claude.
+
+**The intention of this project is to learn and understand the fundamentals of the LangGraph library to see first-hand what are example use cases and structured workflows of a prototype model.**
 
 ### This project uses code and ideas adapted from the following sources
 
